@@ -1,4 +1,5 @@
 // Электроника: к цене добавляется 5% за расширенную гарантию
+
 public class Electronics extends Product {
 
     public Electronics(int id, String name, double price, int stock) {
