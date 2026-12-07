@@ -3,6 +3,7 @@ import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 
+
 public class StoreGUI extends JFrame {
 
     private final ProductService productService;
