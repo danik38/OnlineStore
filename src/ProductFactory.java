@@ -1,6 +1,7 @@
 
 public class ProductFactory {
 
+    
     public static Product createProduct(
             int id,
             String name,
