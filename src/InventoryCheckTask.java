@@ -1,6 +1,7 @@
 
 import java.util.List;
 
+
 // Фоновая задача для проверки остатков товаров
 public class InventoryCheckTask implements Runnable {
 
