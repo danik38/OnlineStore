@@ -5,6 +5,7 @@ public abstract class Product {
     private double price;
     private int stock;
 
+    
     public Product(int id, String name, double price, int stock) {
         this.id = id;
         this.name = name;
